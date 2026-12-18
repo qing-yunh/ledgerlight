@@ -1,0 +1,422 @@
+{
+ "package_id": "PKG-M04-I-POS",
+ "merchant_id": "M-04",
+ "item": "I-POS",
+ "generator_version": "1.0.0",
+ "seed": 20261015,
+ "records": [
+  {
+   "business_date": "2026-02-01",
+   "status": "open",
+   "gross_sales": 47478,
+   "transaction_count": 11,
+   "refunds": 760
+  },
+  {
+   "business_date": "2026-02-02",
+   "status": "open",
+   "gross_sales": 42289,
+   "transaction_count": 10,
+   "refunds": 677
+  },
+  {
+   "business_date": "2026-02-03",
+   "status": "open",
+   "gross_sales": 42504,
+   "transaction_count": 10,
+   "refunds": 680
+  },
+  {
+   "business_date": "2026-02-04",
+   "status": "open",
+   "gross_sales": 48529,
+   "transaction_count": 12,
+   "refunds": 776
+  },
+  {
+   "business_date": "2026-02-05",
+   "status": "open",
+   "gross_sales": 46395,
+   "transaction_count": 11,
+   "refunds": 742
+  },
+  {
+   "business_date": "2026-02-06",
+   "status": "open",
+   "gross_sales": 57488,
+   "transaction_count": 14,
+   "refunds": 920
+  },
+  {
+   "business_date": "2026-02-07",
+   "status": "open",
+   "gross_sales": 63999,
+   "transaction_count": 15,
+   "refunds": 1024
+  },
+  {
+   "business_date": "2026-02-08",
+   "status": "open",
+   "gross_sales": 41619,
+   "transaction_count": 10,
+   "refunds": 666
+  },
+  {
+   "business_date": "2026-02-09",
+   "status": "open",
+   "gross_sales": 38665,
+   "transaction_count": 9,
+   "refunds": 619
+  },
+  {
+   "business_date": "2026-02-10",
+   "status": "open",
+   "gross_sales": 43416,
+   "transaction_count": 10,
+   "refunds": 695
+  },
+  {
+   "business_date": "2026-02-11",
+   "status": "open",
+   "gross_sales": 48576,
+   "transaction_count": 12,
+   "refunds": 777
+  },
+  {
+   "business_date": "2026-02-12",
+   "status": "open",
+   "gross_sales": 49911,
+   "transaction_count": 12,
+   "refunds": 799
+  },
+  {
+   "business_date": "2026-02-13",
+   "status": "open",
+   "gross_sales": 62178,
+   "transaction_count": 15,
+   "refunds": 995
+  },
+  {
+   "business_date": "2026-02-14",
+   "status": "open",
+   "gross_sales": 63081,
+   "transaction_count": 15,
+   "refunds": 1009
+  },
+  {
+   "business_date": "2026-02-15",
+   "status": "open",
+   "gross_sales": 46658,
+   "transaction_count": 11,
+   "refunds": 747
+  },
+  {
+   "business_date": "2026-02-16",
+   "status": "open",
+   "gross_sales": 37622,
+   "transaction_count": 9,
+   "refunds": 602
+  },
+  {
+   "business_date": "2026-02-17",
+   "status": "open",
+   "gross_sales": 43480,
+   "transaction_count": 10,
+   "refunds": 696
+  },
+  {
+   "business_date": "2026-02-18",
+   "status": "open",
+   "gross_sales": 46864,
+   "transaction_count": 11,
+   "refunds": 750
+  },
+  {
+   "business_date": "2026-02-19",
+   "status": "open",
+   "gross_sales": 51801,
+   "transaction_count": 12,
+   "refunds": 829
+  },
+  {
+   "business_date": "2026-02-20",
+   "status": "open",
+   "gross_sales": 57925,
+   "transaction_count": 14,
+   "refunds": 927
+  },
+  {
+   "business_date": "2026-02-21",
+   "status": "open",
+   "gross_sales": 72894,
+   "transaction_count": 17,
+   "refunds": 1166
+  },
+  {
+   "business_date": "2026-02-22",
+   "status": "open",
+   "gross_sales": 45262,
+   "transaction_count": 11,
+   "refunds": 724
+  },
+  {
+   "business_date": "2026-02-23",
+   "status": "open",
+   "gross_sales": 36666,
+   "transaction_count": 9,
+   "refunds": 587
+  },
+  {
+   "business_date": "2026-02-24",
+   "status": "open",
+   "gross_sales": 39150,
+   "transaction_count": 9,
+   "refunds": 626
+  },
+  {
+   "business_date": "2026-02-25",
+   "status": "open",
+   "gross_sales": 41846,
+   "transaction_count": 10,
+   "refunds": 670
+  },
+  {
+   "business_date": "2026-02-26",
+   "status": "open",
+   "gross_sales": 49424,
+   "transaction_count": 12,
+   "refunds": 791
+  },
+  {
+   "business_date": "2026-02-27",
+   "status": "open",
+   "gross_sales": 65445,
+   "transaction_count": 16,
+   "refunds": 1047
+  },
+  {
+   "business_date": "2026-02-28",
+   "status": "open",
+   "gross_sales": 66549,
+   "transaction_count": 16,
+   "refunds": 1065
+  },
+  {
+   "business_date": "2026-03-01",
+   "status": "open",
+   "gross_sales": 47553,
+   "transaction_count": 11,
+   "refunds": 761
+  },
+  {
+   "business_date": "2026-03-02",
+   "status": "open",
+   "gross_sales": 41769,
+   "transaction_count": 10,
+   "refunds": 668
+  },
+  {
+   "business_date": "2026-03-03",
+   "status": "open",
+   "gross_sales": 37847,
+   "transaction_count": 9,
+   "refunds": 606
+  },
+  {
+   "business_date": "2026-03-04",
+   "status": "open",
+   "gross_sales": 41505,
+   "transaction_count": 10,
+   "refunds": 664
+  },
+  {
+   "business_date": "2026-03-05",
+   "status": "open",
+   "gross_sales": 47167,
+   "transaction_count": 11,
+   "refunds": 755
+  },
+  {
+   "business_date": "2026-03-06",
+   "status": "open",
+   "gross_sales": 55759,
+   "transaction_count": 13,
+   "refunds": 892
+  },
+  {
+   "business_date": "2026-03-07",
+   "status": "open",
+   "gross_sales": 62361,
+   "transaction_count": 15,
+   "refunds": 998
+  },
+  {
+   "business_date": "2026-03-08",
+   "status": "open",
+   "gross_sales": 40138,
+   "transaction_count": 10,
+   "refunds": 642
+  },
+  {
+   "business_date": "2026-03-09",
+   "status": "open",
+   "gross_sales": 42832,
+   "transaction_count": 10,
+   "refunds": 685
+  },
+  {
+   "business_date": "2026-03-10",
+   "status": "open",
+   "gross_sales": 42388,
+   "transaction_count": 10,
+   "refunds": 678
+  },
+  {
+   "business_date": "2026-03-11",
+   "status": "open",
+   "gross_sales": 48628,
+   "transaction_count": 12,
+   "refunds": 778
+  },
+  {
+   "business_date": "2026-03-12",
+   "status": "open",
+   "gross_sales": 46088,
+   "transaction_count": 11,
+   "refunds": 737
+  },
+  {
+   "business_date": "2026-03-13",
+   "status": "open",
+   "gross_sales": 63714,
+   "transaction_count": 15,
+   "refunds": 1019
+  },
+  {
+   "business_date": "2026-03-14",
+   "status": "open",
+   "gross_sales": 72213,
+   "transaction_count": 17,
+   "refunds": 1155
+  },
+  {
+   "business_date": "2026-03-15",
+   "status": "open",
+   "gross_sales": 44900,
+   "transaction_count": 11,
+   "refunds": 718
+  },
+  {
+   "business_date": "2026-03-16",
+   "status": "open",
+   "gross_sales": 41257,
+   "transaction_count": 10,
+   "refunds": 660
+  },
+  {
+   "business_date": "2026-03-17",
+   "status": "open",
+   "gross_sales": 43133,
+   "transaction_count": 10,
+   "refunds": 690
+  },
+  {
+   "business_date": "2026-03-18",
+   "status": "open",
+   "gross_sales": 40571,
+   "transaction_count": 10,
+   "refunds": 649
+  },
+  {
+   "business_date": "2026-03-19",
+   "status": "open",
+   "gross_sales": 44365,
+   "transaction_count": 11,
+   "refunds": 710
+  },
+  {
+   "business_date": "2026-03-20",
+   "status": "open",
+   "gross_sales": 55492,
+   "transaction_count": 13,
+   "refunds": 888
+  },
+  {
+   "business_date": "2026-03-21",
+   "status": "open",
+   "gross_sales": 69092,
+   "transaction_count": 16,
+   "refunds": 1105
+  },
+  {
+   "business_date": "2026-03-22",
+   "status": "open",
+   "gross_sales": 46226,
+   "transaction_count": 11,
+   "refunds": 740
+  },
+  {
+   "business_date": "2026-03-23",
+   "status": "open",
+   "gross_sales": 43238,
+   "transaction_count": 10,
+   "refunds": 692
+  },
+  {
+   "business_date": "2026-03-24",
+   "status": "open",
+   "gross_sales": 42638,
+   "transaction_count": 10,
+   "refunds": 682
+  },
+  {
+   "business_date": "2026-03-25",
+   "status": "open",
+   "gross_sales": 44064,
+   "transaction_count": 10,
+   "refunds": 705
+  },
+  {
+   "business_date": "2026-03-26",
+   "status": "open",
+   "gross_sales": 49204,
+   "transaction_count": 12,
+   "refunds": 787
+  },
+  {
+   "business_date": "2026-03-27",
+   "status": "open",
+   "gross_sales": 59665,
+   "transaction_count": 14,
+   "refunds": 955
+  },
+  {
+   "business_date": "2026-03-28",
+   "status": "open",
+   "gross_sales": 71955,
+   "transaction_count": 17,
+   "refunds": 1151
+  },
+  {
+   "business_date": "2026-03-29",
+   "status": "open",
+   "gross_sales": 41093,
+   "transaction_count": 10,
+   "refunds": 657
+  },
+  {
+   "business_date": "2026-03-30",
+   "status": "open",
+   "gross_sales": 39490,
+   "transaction_count": 9,
+   "refunds": 632
+  },
+  {
+   "business_date": "2026-03-31",
+   "status": "open",
+   "gross_sales": 37717,
+   "transaction_count": 9,
+   "refunds": 603
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "about": "The assessment rules this release implements: every result snapshot records their identity.",
+ "id": "LL-ASSESS-1",
+ "version": "1.3",
+ "sha256": "f6624ece98f6b4f5d3e1dab7043eaea170547419bb54f48b66979fb47f33fdf8"
+}

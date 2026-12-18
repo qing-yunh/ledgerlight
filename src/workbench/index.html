@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Ledgerlight simulates how a lender handles loan applications from small UK retailers. All data is synthetic.">
+<title>Ledgerlight — lender workbench</title>
+<link rel="icon" type="image/png" sizes="16x16" href="../ui/ledgerlight-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../ui/ledgerlight-32.png">
+<link rel="stylesheet" href="../ui/styles.css">
+<link rel="stylesheet" href="../workbench3/workbench3.css">
+<script type="module" src="../workbench3/app.mjs"></script>
+</head>
+<body>
+<a class="sr-only" href="#view">Skip to the page</a>
+<header class="shell">
+  <div class="wrap shell-in">
+    <a class="brand" href="#/" aria-label="Ledgerlight, home"><img width="158" height="36" src="../ui/wordmark.svg" alt="Ledgerlight"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/queue" data-nav="queue">Work queue</a>
+      <a href="#/policy" data-nav="policy">Lending policy</a>
+      <a href="#/data" data-nav="data">About the data</a>
+      <button type="button" class="nav-help" id="help-btn" aria-haspopup="dialog">Help</button>
+    </nav>
+    <div class="context">
+      <a class="scen-btn" id="scen-btn" href="#/scenarios"><span>Scenario</span> <b id="scen-label">—</b></a>
+      <button type="button" class="clock" id="clock-btn" aria-haspopup="dialog" disabled>
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2" fill="none" stroke="#AEB8CC" stroke-width="1.5"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3" stroke="#AEB8CC" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>Simulated date</span> <b id="clock-label">—</b>
+      </button>
+      <button type="button" class="clock" id="sim-btn" aria-haspopup="dialog" aria-label="Scenario controls" disabled><b>Scenario</b><span> controls</span></button>
+    </div>
+  </div>
+</header>
+<div class="demo-banner" role="note"><div class="wrap">Demo environment · Synthetic data</div></div>
+
+<div id="announce" class="sr-only" role="status" aria-live="polite"></div>
+<div id="view" tabindex="-1"><main><div class="wrap"><p class="meta" role="status">Loading…</p></div></main></div>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Ledgerlight is a product demonstration on synthetic data. It is not a lender and does not offer credit or move money.</p>
+  </div>
+</footer>
+
+<dialog id="clock-dlg" aria-labelledby="clock-title"><div class="dlg"></div></dialog>
+<dialog id="sim-dlg" aria-labelledby="sim-title"><div class="dlg"></div></dialog>
+<dialog id="del-dlg" aria-labelledby="del-title"><div class="dlg"></div></dialog>
+<dialog id="pre-dlg" aria-labelledby="pre-title"><div class="dlg"></div></dialog>
+<dialog id="drawer" class="drawer" aria-labelledby="dr-title">
+  <div class="drawer-in">
+    <div class="drawer-head">
+      <div><span class="kicker" id="dr-kicker"></span><h2 id="dr-title" tabindex="-1"></h2></div>
+      <button type="button" class="drawer-close" data-close>Close</button>
+      <p class="scope" id="dr-scope"></p>
+    </div>
+    <div class="drawer-body" id="dr-body"></div>
+  </div>
+</dialog>
+
+<dialog id="help-dlg" class="help-dlg" aria-labelledby="help-title">
+  <div class="dlg">
+    <h2 id="help-title">Terms</h2>
+    <dl class="gloss">
+      <dt>Hard rules (H1–H3)</dt><dd>Policy requirements. Failing one means the engine recommends decline; no score makes up for it.</dd>
+      <dt>Engine recommendation</dt><dd>The policy outcome for a version: approve, further review, decline or missing data first. Set on arrival. Not a decision.</dd>
+      <dt>Auto-approval (AA1–AA7)</dt><dd>Rule set AUTO-v1, checked once on arrival: switch on, engine recommends approval, all data checks complete, hard rules passed, score 80 or more, stress cover 1.20× or more, amount £25,000 or less. All met: approved and offer issued without a credit note. Otherwise the application goes to an analyst; not a decline.</dd>
+      <dt>Approval conditions (A1–A7)</dt><dd>What a manual approval needs, including a credit note. The credit decision is yours: approve, decline or request information.</dd>
+      <dt>Credit note</dt><dd>Main risks, mitigants and a recommendation of at least 20 characters. Required for every manual decision.</dd>
+      <dt>Versions</dt><dd>Version 0 is the request as made. Versions 1–3 are alternative terms, each assessed on the same records. Previews are not saved.</dd>
+      <dt>Score and tier</dt><dd>Points from five measures, in tiers A–C. Tier A is not required for approval.</dd>
+      <dt>Repayment cover</dt><dd>Average monthly operating cash flow over the assessment period divided by monthly repayments. An average, not every month.</dd>
+      <dt>Stress cover</dt><dd>Repayment cover if sales fell 20%. A stress test, not a forecast.</dd>
+      <dt>Unknown</dt><dd>Cannot be worked out from the records. Not zero and not a pass.</dd>
+      <dt>Explained difference</dt><dd>A data difference you reviewed and recorded as explained. The data is unchanged.</dd>
+      <dt>Dates</dt><dd>Assessment period Oct 2025 – Sep 2026; records to 14 Oct 2026; assessed as at 15 Oct 2026. Applications are accepted and approved until 13 Nov 2026. Moving the scenario date does not update records or reassess.</dd>
+      <dt>Monthly rate</dt><dd class="js-rate-help">Charged monthly on the reducing balance. Not an APR.</dd>
+      <dt>Arrears</dt><dd>Instalments unpaid after their due date, from the next day; no grace period. Days past due count from the earliest unpaid instalment. Payments clear the oldest instalment first, in full. No late fees or default interest; the schedule does not change.</dd>
+      <dt>Principal outstanding</dt><dd>Advance less principal received. Includes the principal part of arrears, not the interest part.</dd>
+      <dt>Round 2</dt><dd>A second assessment after the business sends information. Final review: no further requests.</dd>
+      <dt>Information received</dt><dd>Information has arrived. Nothing is reassessed until round 2 starts.</dd>
+      <dt>Receipt only</dt><dd>Arrival is logged; there is no content to read and the assessment does not change.</dd>
+      <dt>Not supported in this demo</dt><dd>Can be requested, but will not arrive in this demo.</dd>
+      <dt>Simulated</dt><dd>Business actions (applications, replies, payments) are simulated. No credit is offered and no money moves.</dd>
+    </dl>
+    <div class="acts"><button type="button" class="btn btn-quiet" data-close>Close</button></div>
+  </div>
+</dialog>
+<noscript><p class="meta">Ledgerlight needs JavaScript.</p></noscript>
+</body>
+</html>

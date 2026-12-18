@@ -1,0 +1,15 @@
+{
+ "about": "The lender rules this release implements: every scenario records their identities and is replayed only under them.",
+ "rules": [
+  {
+   "id": "LL-WORKBENCH-1",
+   "version": "0.3",
+   "sha256": "0cdae0ddfdc53836cb3359973422f7e62ff68eb94ab90b634d6509417d7ed3cc"
+  },
+  {
+   "id": "LL-ROUNDS-1",
+   "version": "0.3",
+   "sha256": "cbd23b2ea3726150c90cfd3a5b8385f0577907040aae8eb5d3b904142b0063e7"
+  }
+ ]
+}

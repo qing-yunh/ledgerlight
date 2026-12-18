@@ -1,0 +1,123 @@
+{
+ "manifest_version": 1,
+ "dataset_sha256": "77b40c5e08d7a3b8021afdceaddebeb1279049a7fd83099c10d7aed4896bc7d4",
+ "generator_version": "1.0.0",
+ "seed": 20261015,
+ "packages": [
+  {
+   "package_id": "PKG-M04-I-POS",
+   "merchant_id": "M-04",
+   "item": "I-POS",
+   "file": "PKG-M04-I-POS.json",
+   "content_sha256": "a702401ff5e0f7e92649c72e5ed42580c2a9ee3bf4cfc60d8b87c4c3a3457bfa",
+   "file_sha256": "e9790dcba0e1637cabccae60f6ca7d247fc9382b561d784dabd3ef2c5d85f9af",
+   "record_count": 59
+  }
+ ],
+ "notes": {
+  "file": "notes.json",
+  "file_sha256": "3c79676643ae1ff422bcd759a27e802b790a48095c21c07e5b805167e86597a2",
+  "items": [
+   {
+    "note_id": "NOTE-I-CASHFLOW",
+    "item": "I-CASHFLOW",
+    "template_sha256": "de422c8e0f97596fec5de35f02c1663860cfb1faf636477b87e3ab6f6233ddd3",
+    "expanded_sha256": {
+     "M-01": "87c0c1421749d1de6adefc372e0bb9e1972b4741aa5455f22cff313907757445",
+     "M-02": "8f29f03ef18ad4b9b37fb2ee8158332e39a5fbcc4bf109b355d0436e5d4e5794",
+     "M-03": "d4c5a5579d5e1f987b119d3ea99d1bcf260939c49086aeaabbc36a2cfad10e4f",
+     "M-04": "7d7403edfdaeb867e02fb1d467fdb8476ffd2c74184e9eae6acc2d0294c081e5",
+     "M-05": "e7e100fa23eb2d108b7145cf11b2c9cfbc8b31b9af8b4399c4e7cada1aa7031e"
+    }
+   },
+   {
+    "note_id": "NOTE-I-SALES",
+    "item": "I-SALES",
+    "template_sha256": "4b1acd3993a0dec7b8945d06c066d5b0b67a9cc72f3041c278a743f0d721da45",
+    "expanded_sha256": {
+     "M-01": "807dbbf9ad45cabd0608933d954b903bf1d064a7d5f4b8f86ae09013f48ec5f0",
+     "M-02": "a204ebd39117aaaf6bc7b074f1d4e6e9842f6e7512f6af29e5652ce9e34ad817",
+     "M-03": "1296c5c72ec09902ba8c175352a764b65dbc54d0c9bc292697e0c77bb7a639b6",
+     "M-04": "c6db82a942c589b472bd0c4f9d0e70bcb514f2356650ff39cd2001c449d7043e",
+     "M-05": "ceabea1b4e3bd5543dda7263265b4d6af6755e881fb7ea1b94296037ee8a3616"
+    }
+   },
+   {
+    "note_id": "NOTE-I-REFUNDS",
+    "item": "I-REFUNDS",
+    "template_sha256": "97a6db2ec7164f71ffd1370597561e32998abfedf74c1bd69c6ee36fd66b224c",
+    "expanded_sha256": {
+     "M-01": "778d85ee446c9711d7d5249d7208a3a6e13fe1534e705459306d4e24ed9935a7",
+     "M-02": "59f5f2fceaa3aa08aba71b81eb88f865a08a12ff8e7355bcf23d2428a80cb79d",
+     "M-03": "bf32d745a90c77bda158c49c17404dfacd5e6030be5dedfead09fd03e4ac414d",
+     "M-04": "330b2c778107b04dd4792d4f3e2bd2d61db44f74bcc637299e4cced873aad05b",
+     "M-05": "3f5793eb605662d7e5ecf8150e8de6f9b0f446663bf6febbc2ddda151160957c"
+    }
+   },
+   {
+    "note_id": "NOTE-I-BALANCE-LOW",
+    "item": "I-BALANCE-LOW",
+    "template_sha256": "9c61ec404dfd688317465e67d77248899a6acb2a9bbcfb2bed18cba70a2f73a7",
+    "expanded_sha256": {
+     "M-01": "0f0457d0b9868cb92382ddf833b24c3898055afdf263fdf5ae1f5e1acfb7c3d7",
+     "M-02": "ec1297a09f7bbab263e4c11eeeb3b1f1f8c1bc2563139c771e969ddea794fe53",
+     "M-03": "86e46be559bc88f780c7c099904697186e1eba8437720e2f9045a723e57a9c2b",
+     "M-04": "480334d8966f88a2a750c05e3fcc0ca265e9c6aea1d30a35c896a6fa08b2fedc",
+     "M-05": "61561f66b49c1a8b899aba672589ab5d70b56be482e88b3c0f89a6342e664889"
+    }
+   }
+  ]
+ },
+ "support": {
+  "I-POS": {
+   "category": "fact",
+   "supply": "package",
+   "enters_assessment": true
+  },
+  "I-STATEMENTS": {
+   "category": "fact",
+   "supply": "none",
+   "enters_assessment": false
+  },
+  "I-OPENING": {
+   "category": "fact",
+   "supply": "none",
+   "enters_assessment": false
+  },
+  "I-CASHFLOW": {
+   "category": "explanation",
+   "supply": "receipt",
+   "enters_assessment": false
+  },
+  "I-SALES": {
+   "category": "explanation",
+   "supply": "receipt",
+   "enters_assessment": false
+  },
+  "I-REFUNDS": {
+   "category": "explanation",
+   "supply": "receipt",
+   "enters_assessment": false
+  },
+  "I-BALANCE-LOW": {
+   "category": "explanation",
+   "supply": "receipt",
+   "enters_assessment": false
+  },
+  "I-SETTLEMENT": {
+   "category": "reconciliation",
+   "supply": "none",
+   "enters_assessment": false
+  },
+  "I-BALANCES": {
+   "category": "reconciliation",
+   "supply": "none",
+   "enters_assessment": false
+  },
+  "I-DEBTS": {
+   "category": "reconciliation",
+   "supply": "none",
+   "enters_assessment": false
+  }
+ }
+}

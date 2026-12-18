@@ -1,0 +1,25 @@
+{
+ "placeholder": "{business}",
+ "notes": [
+  {
+   "note_id": "NOTE-I-CASHFLOW",
+   "item": "I-CASHFLOW",
+   "template": "{business} says it has sent recent management accounts and a 12-month cash-flow forecast. This demo has no attachment or content for them. They are not part of the assessment and have not been checked."
+  },
+  {
+   "note_id": "NOTE-I-SALES",
+   "item": "I-SALES",
+   "template": "{business} says it has sent a written explanation of why its sales vary through the year. This demo has no attachment or content for it. It is not part of the assessment and has not been checked."
+  },
+  {
+   "note_id": "NOTE-I-REFUNDS",
+   "item": "I-REFUNDS",
+   "template": "{business} says it has sent a written explanation of its refund levels. This demo has no attachment or content for it. It is not part of the assessment and has not been checked."
+  },
+  {
+   "note_id": "NOTE-I-BALANCE-LOW",
+   "item": "I-BALANCE-LOW",
+   "template": "{business} says it has sent a written explanation of the periods when its balance was low. This demo has no attachment or content for it. It is not part of the assessment and has not been checked."
+  }
+ ]
+}
